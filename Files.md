@@ -29,8 +29,8 @@ WI1.P | Math the wizard
 WI2.P | Math the wizard's Tower
 
 ## Sprite sheets
-File name | Contents
---------- | --------
+File name | Contents | number of subimages
+--------- | -------- | -------------------
 diska/AU1.CEL | Intro sequence druid raising arms 
 diska/CO1.CEL | Ending Knight Star Constellation
 diska/DA1.CEL | Intro sequence, top down images of druids walking
@@ -42,4 +42,5 @@ diska/LI1.CEL | Knight/druid offering to danu closeup
 diska/OV1.CEL | Close up of foliage from intro sequence
 diska/BOLD.F | Bold font images, "Moonstone" banner, copyright message, created by message
 diskb/SEL.CEL | 0: Menu Arrow, 1: Portrait Border, 2-5: Select Knight Portraits
+diskb/BLO1.CEL | Blood stains | 41
 SMALL.FON | small font images
