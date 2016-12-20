@@ -31,6 +31,15 @@ WI2.P | Math the wizard's Tower
 ## Sprite sheets
 File name | Contents
 --------- | --------
-BOLD.F | Bold font images, "Moonstone" banner, copyright message, created by message
-SEL.CEL | 0: Menu Arrow, 1: Portrait Border, 2-5: Select Knight Portraits
+diska/AU1.CEL | Intro sequence druid raising arms 
+diska/CO1.CEL | Ending Knight Star Constellation
+diska/DA1.CEL | Intro sequence, top down images of druids walking
+diska/DG1.CEL | Ending, female dancers
+diska/DW1.CEL | Intro druids walking away
+diska/HA1.CEL | Intro/ending knight clenching fist/moonstone
+diska/KLIFT.CEL | Knight offering to danu with lightning
+diska/LI1.CEL | Knight/druid offering to danu closeup
+diska/OV1.CEL | Close up of foliage from intro sequence
+diska/BOLD.F | Bold font images, "Moonstone" banner, copyright message, created by message
+diskb/SEL.CEL | 0: Menu Arrow, 1: Portrait Border, 2-5: Select Knight Portraits
 SMALL.FON | small font images
