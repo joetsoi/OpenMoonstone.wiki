@@ -45,4 +45,5 @@ diska/BOLD.F | Bold font images, "Moonstone" banner, copyright message, created 
 diskb/SEL.CEL | 0: Menu Arrow, 1: Portrait Border, 2-5: Select Knight Portraits
 diskb/BLO1.CEL | Blood stains | 41
 diskb/KI.CEL | 0-2: inventory moonstones, 3: ring, 4: potion, 5-8: keys to the valley, 9: orb/seeing, 10: talisman, 11-15: scrolls, 16:edge of scroll?, 17 - 18: knight life/profile, 19-20: map frog, 21: dagger, 22: sword, 23:broad, 24:bastard sword, 25: sword of sharpness, 26: inventory column, 27: leather armour, 28: chainmail, 29: armour 3, 30: battle armour. 31-33: chest, 34-37: vines, 38: stat str, 39: stat con, 40: stat end, 41: stat xp, 42: stat gold, 43: stat hit, 44; next knight, 45-49: phases of the moon next day.
+diskb/MI.C | map images, knights/frogs/dragon etc | 47
 SMALL.FON | small font images
