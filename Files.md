@@ -4,6 +4,7 @@ Extension | Notes
 P, PIV | fullscreen background
 *B.CMP | Lair background
 F, FON | Font files
+OB, CEL | Spritesheet files, encoded same
 
 # Image files
 ## Full screen images
@@ -48,3 +49,8 @@ diskb/KI.CEL | 0-2: inventory moonstones, 3: ring, 4: potion, 5-8: keys to the v
 diskb/MI.C | map images, knights/frogs/dragon etc | 47
 diskb/PO.C | sword pointer | 1
 SMALL.FON | small font images
+HE1.OB, KN1.OB | knight walking/attacking animations, HE/KN files seem the same apart from a different palette4
+HE2.OB, KN2.OB | other knight animations/poses | 24
+HE3.OB, KN3.OB | other knight blood/damage/dead poses/animations | 64
+
+
